@@ -19,7 +19,7 @@ ruumidev@github:~$ ./welcome.sh
 <img src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/Waifu/yuki.gif" alt="Unfortunately I didn't find the author of the pic, feel to open a pull request if found" width="260" />
 <br>
 <p align="center">
-<img alt="#707f86" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/707f86.png" width="25" height="20" /><img alt="#b9c6cf" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/b9c6cf.png" width="25" height="20" /><img alt="#038599" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/038599.png" width="25" height="20" /><img alt="#842a33" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/842a33.png" width="25" height="20" /><img alt="#f9f9f7" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/f9f9f7.png" width="25" height="20" />
+<img alt="#eeb0ba" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/eeb0ba.png" width="25" height="20" /><img alt="#b99397" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/b99397.png" width="25" height="20" /><img alt="#e8d2d8" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/e8d2d8.png" width="25" height="20" /><img alt="#fdfcfa" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/fdfcfa.png" width="25" height="20" /><img alt="#716562" src="https://raw.githubusercontent.com/RuumiDev/RuumiDev/main/img/716562.png" width="25" height="20" />
 </p>
 </td>
 <td width="75%" valign="middle">
